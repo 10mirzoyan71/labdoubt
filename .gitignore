@@ -1,0 +1,14 @@
+.venv/
+.idea/
+__pycache__/
+.pytest_cache/
+*.log
+data/
+models/
+.env
+# raw transcripts of the agent sessions (3 MB); the summary is results/agent_<model>.json
+results/agent/
+# recreated in a few seconds by experiments/agent_trial.py
+results/healthy_scores.json
+# working notes, not part of the published project
+docs/study_plan.md

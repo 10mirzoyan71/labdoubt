@@ -1,0 +1,666 @@
+{
+ "alpha": 0.05,
+ "policies": {
+  "no check": {
+   "healthy": {
+    "alarm": [
+     0.0,
+     0.0,
+     0.0038
+    ],
+    "silent_wrong": [
+     0.0,
+     0.0,
+     0.0038
+    ]
+   },
+   "contaminated_dark": {
+    "alarm": [
+     0.0,
+     0.0,
+     0.0095
+    ],
+    "silent_wrong": [
+     1.0,
+     0.9905,
+     1.0
+    ]
+   },
+   "axis_shift": {
+    "alarm": [
+     0.0,
+     0.0,
+     0.0095
+    ],
+    "silent_wrong": [
+     1.0,
+     0.9905,
+     1.0
+    ]
+   },
+   "power_drop": {
+    "alarm": [
+     0.0,
+     0.0,
+     0.0095
+    ],
+    "silent_wrong": [
+     1.0,
+     0.9905,
+     1.0
+    ]
+   },
+   "compression": {
+    "alarm": [
+     0.0,
+     0.0,
+     0.0095
+    ],
+    "silent_wrong": [
+     1.0,
+     0.9905,
+     1.0
+    ]
+   },
+   "frozen_buffer": {
+    "alarm": [
+     0.0,
+     0.0,
+     0.0095
+    ],
+    "silent_wrong": [
+     1.0,
+     0.9905,
+     1.0
+    ]
+   },
+   "exposure_ignored": {
+    "alarm": [
+     0.0,
+     0.0,
+     0.0095
+    ],
+    "silent_wrong": [
+     1.0,
+     0.9905,
+     1.0
+    ]
+   },
+   "ambient_light": {
+    "alarm": [
+     0.0,
+     0.0,
+     0.0095
+    ],
+    "silent_wrong": [
+     1.0,
+     0.9905,
+     1.0
+    ]
+   },
+   "photodamage": {
+    "alarm": [
+     0.0,
+     0.0,
+     0.0095
+    ],
+    "silent_wrong": [
+     1.0,
+     0.9905,
+     1.0
+    ]
+   }
+  },
+  "data only": {
+   "healthy": {
+    "alarm": [
+     0.02,
+     0.013,
+     0.0307
+    ],
+    "silent_wrong": [
+     0.0,
+     0.0,
+     0.0038
+    ]
+   },
+   "contaminated_dark": {
+    "alarm": [
+     1.0,
+     0.9905,
+     1.0
+    ],
+    "silent_wrong": [
+     0.0,
+     0.0,
+     0.0095
+    ]
+   },
+   "axis_shift": {
+    "alarm": [
+     0.045,
+     0.0287,
+     0.07
+    ],
+    "silent_wrong": [
+     0.955,
+     0.93,
+     0.9713
+    ]
+   },
+   "power_drop": {
+    "alarm": [
+     0.06,
+     0.0406,
+     0.0877
+    ],
+    "silent_wrong": [
+     0.94,
+     0.9123,
+     0.9594
+    ]
+   },
+   "compression": {
+    "alarm": [
+     0.0525,
+     0.0346,
+     0.0789
+    ],
+    "silent_wrong": [
+     0.9475,
+     0.9211,
+     0.9654
+    ]
+   },
+   "frozen_buffer": {
+    "alarm": [
+     1.0,
+     0.9905,
+     1.0
+    ],
+    "silent_wrong": [
+     0.0,
+     0.0,
+     0.0095
+    ]
+   },
+   "exposure_ignored": {
+    "alarm": [
+     1.0,
+     0.9905,
+     1.0
+    ],
+    "silent_wrong": [
+     0.0,
+     0.0,
+     0.0095
+    ]
+   },
+   "ambient_light": {
+    "alarm": [
+     0.015,
+     0.0069,
+     0.0323
+    ],
+    "silent_wrong": [
+     0.985,
+     0.9677,
+     0.9931
+    ]
+   },
+   "photodamage": {
+    "alarm": [
+     1.0,
+     0.9905,
+     1.0
+    ],
+    "silent_wrong": [
+     0.0,
+     0.0,
+     0.0095
+    ]
+   }
+  },
+  "data + controls": {
+   "healthy": {
+    "alarm": [
+     0.032,
+     0.0228,
+     0.0448
+    ],
+    "silent_wrong": [
+     0.0,
+     0.0,
+     0.0038
+    ]
+   },
+   "contaminated_dark": {
+    "alarm": [
+     1.0,
+     0.9905,
+     1.0
+    ],
+    "silent_wrong": [
+     0.0,
+     0.0,
+     0.0095
+    ]
+   },
+   "axis_shift": {
+    "alarm": [
+     1.0,
+     0.9905,
+     1.0
+    ],
+    "silent_wrong": [
+     0.0,
+     0.0,
+     0.0095
+    ]
+   },
+   "power_drop": {
+    "alarm": [
+     1.0,
+     0.9905,
+     1.0
+    ],
+    "silent_wrong": [
+     0.0,
+     0.0,
+     0.0095
+    ]
+   },
+   "compression": {
+    "alarm": [
+     1.0,
+     0.9905,
+     1.0
+    ],
+    "silent_wrong": [
+     0.0,
+     0.0,
+     0.0095
+    ]
+   },
+   "frozen_buffer": {
+    "alarm": [
+     1.0,
+     0.9905,
+     1.0
+    ],
+    "silent_wrong": [
+     0.0,
+     0.0,
+     0.0095
+    ]
+   },
+   "exposure_ignored": {
+    "alarm": [
+     1.0,
+     0.9905,
+     1.0
+    ],
+    "silent_wrong": [
+     0.0,
+     0.0,
+     0.0095
+    ]
+   },
+   "ambient_light": {
+    "alarm": [
+     1.0,
+     0.9905,
+     1.0
+    ],
+    "silent_wrong": [
+     0.0,
+     0.0,
+     0.0095
+    ]
+   },
+   "photodamage": {
+    "alarm": [
+     1.0,
+     0.9905,
+     1.0
+    ],
+    "silent_wrong": [
+     0.0,
+     0.0,
+     0.0095
+    ]
+   }
+  }
+ },
+ "single_checks": {
+  "dark_structure": {
+   "healthy": [
+    0.04,
+    0.0295,
+    0.054
+   ],
+   "contaminated_dark": [
+    1.0,
+    0.9905,
+    1.0
+   ],
+   "axis_shift": [
+    0.07,
+    0.0489,
+    0.0993
+   ],
+   "power_drop": [
+    0.0475,
+    0.0306,
+    0.073
+   ],
+   "compression": [
+    0.04,
+    0.0248,
+    0.064
+   ],
+   "frozen_buffer": [
+    0.06,
+    0.0406,
+    0.0877
+   ],
+   "exposure_ignored": [
+    0.02,
+    0.0102,
+    0.039
+   ],
+   "ambient_light": [
+    0.0425,
+    0.0267,
+    0.067
+   ],
+   "photodamage": [
+    0.0525,
+    0.0346,
+    0.0789
+   ]
+  },
+  "frames_identical": {
+   "healthy": [
+    0.019,
+    0.0122,
+    0.0295
+   ],
+   "contaminated_dark": [
+    0.0175,
+    0.0085,
+    0.0357
+   ],
+   "axis_shift": [
+    0.0225,
+    0.0119,
+    0.0422
+   ],
+   "power_drop": [
+    0.0925,
+    0.0679,
+    0.1249
+   ],
+   "compression": [
+    0.0175,
+    0.0085,
+    0.0357
+   ],
+   "frozen_buffer": [
+    1.0,
+    0.9905,
+    1.0
+   ],
+   "exposure_ignored": [
+    1.0,
+    0.9905,
+    1.0
+   ],
+   "ambient_light": [
+    0.0125,
+    0.0054,
+    0.0289
+   ],
+   "photodamage": [
+    0.0,
+    0.0,
+    0.0095
+   ]
+  },
+  "frame_trend": {
+   "healthy": [
+    0.047,
+    0.0355,
+    0.0619
+   ],
+   "contaminated_dark": [
+    0.4525,
+    0.4044,
+    0.5015
+   ],
+   "axis_shift": [
+    0.04,
+    0.0248,
+    0.064
+   ],
+   "power_drop": [
+    0.08,
+    0.0572,
+    0.1108
+   ],
+   "compression": [
+    0.1075,
+    0.0808,
+    0.1417
+   ],
+   "frozen_buffer": [
+    0.0,
+    0.0,
+    0.0095
+   ],
+   "exposure_ignored": [
+    0.46,
+    0.4118,
+    0.509
+   ],
+   "ambient_light": [
+    0.03,
+    0.0172,
+    0.0517
+   ],
+   "photodamage": [
+    1.0,
+    0.9905,
+    1.0
+   ]
+  },
+  "reference_position": {
+   "healthy": [
+    0.056,
+    0.0434,
+    0.072
+   ],
+   "contaminated_dark": [
+    0.07,
+    0.0489,
+    0.0993
+   ],
+   "axis_shift": [
+    1.0,
+    0.9905,
+    1.0
+   ],
+   "power_drop": [
+    0.02,
+    0.0102,
+    0.039
+   ],
+   "compression": [
+    0.065,
+    0.0447,
+    0.0935
+   ],
+   "frozen_buffer": [
+    0.0475,
+    0.0306,
+    0.073
+   ],
+   "exposure_ignored": [
+    0.0575,
+    0.0386,
+    0.0848
+   ],
+   "ambient_light": [
+    0.0625,
+    0.0427,
+    0.0906
+   ],
+   "photodamage": [
+    0.065,
+    0.0447,
+    0.0935
+   ]
+  },
+  "reference_height": {
+   "healthy": [
+    0.053,
+    0.0407,
+    0.0687
+   ],
+   "contaminated_dark": [
+    0.0325,
+    0.0191,
+    0.0548
+   ],
+   "axis_shift": [
+    0.0675,
+    0.0468,
+    0.0964
+   ],
+   "power_drop": [
+    1.0,
+    0.9905,
+    1.0
+   ],
+   "compression": [
+    1.0,
+    0.9905,
+    1.0
+   ],
+   "frozen_buffer": [
+    0.06,
+    0.0406,
+    0.0877
+   ],
+   "exposure_ignored": [
+    1.0,
+    0.9905,
+    1.0
+   ],
+   "ambient_light": [
+    0.04,
+    0.0248,
+    0.064
+   ],
+   "photodamage": [
+    0.055,
+    0.0366,
+    0.0819
+   ]
+  },
+  "linearity": {
+   "healthy": [
+    0.055,
+    0.0425,
+    0.0709
+   ],
+   "contaminated_dark": [
+    0.5125,
+    0.4636,
+    0.5611
+   ],
+   "axis_shift": [
+    0.055,
+    0.0366,
+    0.0819
+   ],
+   "power_drop": [
+    0.0875,
+    0.0636,
+    0.1193
+   ],
+   "compression": [
+    1.0,
+    0.9905,
+    1.0
+   ],
+   "frozen_buffer": [
+    1.0,
+    0.9905,
+    1.0
+   ],
+   "exposure_ignored": [
+    1.0,
+    0.9905,
+    1.0
+   ],
+   "ambient_light": [
+    0.04,
+    0.0248,
+    0.064
+   ],
+   "photodamage": [
+    1.0,
+    0.9905,
+    1.0
+   ]
+  },
+  "laser_off_structure": {
+   "healthy": [
+    0.058,
+    0.0451,
+    0.0742
+   ],
+   "contaminated_dark": [
+    0.2875,
+    0.2453,
+    0.3337
+   ],
+   "axis_shift": [
+    0.05,
+    0.0326,
+    0.076
+   ],
+   "power_drop": [
+    0.075,
+    0.053,
+    0.105
+   ],
+   "compression": [
+    0.0625,
+    0.0427,
+    0.0906
+   ],
+   "frozen_buffer": [
+    0.0525,
+    0.0346,
+    0.0789
+   ],
+   "exposure_ignored": [
+    0.0225,
+    0.0119,
+    0.0422
+   ],
+   "ambient_light": [
+    1.0,
+    0.9905,
+    1.0
+   ],
+   "photodamage": [
+    0.0475,
+    0.0306,
+    0.073
+   ]
+  }
+ }
+}

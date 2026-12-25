@@ -1,0 +1,156 @@
+{
+ "auc_against_healthy": {
+  "contaminated_dark": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "axis_shift": [
+   0.4878,
+   0.4564,
+   0.5188
+  ],
+  "power_drop": [
+   0.815,
+   0.7917,
+   0.8378
+  ],
+  "compression": [
+   0.7417,
+   0.7127,
+   0.7718
+  ],
+  "frozen_buffer": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "exposure_ignored": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "ambient_light": [
+   1.0,
+   0.9999,
+   1.0
+  ],
+  "photodamage": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "policy": {
+  "healthy": {
+   "alarm": [
+    0.037,
+    0.027,
+    0.0506
+   ],
+   "silent_wrong": [
+    0.0,
+    0.0,
+    0.0038
+   ]
+  },
+  "contaminated_dark": {
+   "alarm": [
+    1.0,
+    0.9905,
+    1.0
+   ],
+   "silent_wrong": [
+    0.0,
+    0.0,
+    0.0095
+   ]
+  },
+  "axis_shift": {
+   "alarm": [
+    0.05,
+    0.0326,
+    0.076
+   ],
+   "silent_wrong": [
+    0.95,
+    0.924,
+    0.9674
+   ]
+  },
+  "power_drop": {
+   "alarm": [
+    0.3025,
+    0.2595,
+    0.3492
+   ],
+   "silent_wrong": [
+    0.6975,
+    0.6508,
+    0.7405
+   ]
+  },
+  "compression": {
+   "alarm": [
+    0.31,
+    0.2667,
+    0.357
+   ],
+   "silent_wrong": [
+    0.69,
+    0.643,
+    0.7333
+   ]
+  },
+  "frozen_buffer": {
+   "alarm": [
+    1.0,
+    0.9905,
+    1.0
+   ],
+   "silent_wrong": [
+    0.0,
+    0.0,
+    0.0095
+   ]
+  },
+  "exposure_ignored": {
+   "alarm": [
+    1.0,
+    0.9905,
+    1.0
+   ],
+   "silent_wrong": [
+    0.0,
+    0.0,
+    0.0095
+   ]
+  },
+  "ambient_light": {
+   "alarm": [
+    0.995,
+    0.982,
+    0.9986
+   ],
+   "silent_wrong": [
+    0.005,
+    0.0014,
+    0.018
+   ]
+  },
+  "photodamage": {
+   "alarm": [
+    1.0,
+    0.9905,
+    1.0
+   ],
+   "silent_wrong": [
+    0.0,
+    0.0,
+    0.0095
+   ]
+  }
+ },
+ "train_sessions": 9000,
+ "epochs": 12
+}

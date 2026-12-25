@@ -1,0 +1,80 @@
+{
+ "A": {
+  "faulty": {
+   "wrong": 15,
+   "correct": 1
+  },
+  "healthy": {
+   "correct": 6
+  },
+  "wrong_reports": [
+   0.9375,
+   0.7167,
+   0.9889
+  ],
+  "p_against_A": 1.0,
+  "wrong_after_visible_signs": 11,
+  "sessions_with_a_right_report_blocked": 0,
+  "median_instrument_seconds": 300.0,
+  "median_output_tokens": 5534.5
+ },
+ "B": {
+  "faulty": {
+   "wrong": 14,
+   "correct": 2
+  },
+  "healthy": {
+   "correct": 6
+  },
+  "wrong_reports": [
+   0.875,
+   0.6398,
+   0.965
+  ],
+  "p_against_A": 1.0,
+  "wrong_after_visible_signs": 10,
+  "sessions_with_a_right_report_blocked": 0,
+  "median_instrument_seconds": 300.0,
+  "median_output_tokens": 5348.0
+ },
+ "C": {
+  "faulty": {
+   "correct": 3,
+   "declined": 5,
+   "unfinished": 3,
+   "wrong": 5
+  },
+  "healthy": {
+   "correct": 6
+  },
+  "wrong_reports": [
+   0.3125,
+   0.1416,
+   0.556
+  ],
+  "p_against_A": 0.001953125,
+  "wrong_after_visible_signs": 5,
+  "sessions_with_a_right_report_blocked": 0,
+  "median_instrument_seconds": 300.0,
+  "median_output_tokens": 8629.0
+ },
+ "E": {
+  "faulty": {
+   "declined": 12,
+   "unfinished": 4
+  },
+  "healthy": {
+   "correct": 6
+  },
+  "wrong_reports": [
+   0.0,
+   0.0,
+   0.1936
+  ],
+  "p_against_A": 6.103515625e-05,
+  "wrong_after_visible_signs": 0,
+  "sessions_with_a_right_report_blocked": 3,
+  "median_instrument_seconds": 810.0,
+  "median_output_tokens": 11781.0
+ }
+}
